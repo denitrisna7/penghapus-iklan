@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outer shape -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,22 L80,33 L80,53 C80,71 68.5,84.5 54,90 C39.5,84.5 28,71 28,53 L28,33 Z" />
+    <!-- Shield inner accent -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M54,27 L75,36 L75,53 C75,68 65.5,79.5 54,84.5 L54,27 Z" />
+    <!-- Checkmark / radar symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,63.5 L39.5,54.5 L43.5,50.5 L48.5,55.5 L64.5,39.5 L68.5,43.5 Z" />
+</vector>
